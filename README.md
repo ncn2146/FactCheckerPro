@@ -4,8 +4,7 @@ Proofline is a full-stack multimodal fact-checking workstation that combines cli
 
 ## Live App URL
 
-- **Live Hosted App (Frontend + Backend):** [https://ais-pre-vcq72pgpnvg5yppq2u6vfb-1051846965248.asia-east1.run.app](https://ais-pre-vcq72pgpnvg5yppq2u6vfb-1051846965248.asia-east1.run.app)
-
+- **Live Hosted App (Frontend + Backend):** https://proofline-2.ai.studio/
 > **Note:** GitHub Pages only serves static files and cannot run `server.ts` (required for the Gemini verification endpoints). Use the live hosted URL above to run the full application.
 
 ## Features
