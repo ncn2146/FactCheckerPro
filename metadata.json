@@ -1,0 +1,6 @@
+{
+  "name": "Proofline",
+  "description": "Multimodal fact-checking workstation combining EXIF metadata forensics, computer vision analysis, NLP claim extraction, live web evidence retrieval, and explainable verdicts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
